@@ -4,3 +4,4 @@
 ## Contribute
 * [[Report Bugs|Report-Bugs]] How to let us know something isn't working.
 * [[Build Instructions|Build-Instructions]] How to build Delver Engine from source.
+* [[Submit Code Changes|Submit-Code-Changes]] How to contribute code to the Delver Engine project.

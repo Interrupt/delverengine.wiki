@@ -25,3 +25,5 @@ Have a bug fix or a new feature you'd like to see? Send it our way! Please make 
   ```
 
 * Submit a pull request.
+
+* Create an issue.

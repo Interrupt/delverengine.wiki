@@ -5,8 +5,8 @@ For questions please first visit the [Official Delver Community Discord](https:/
 * Visit the issues tab on the repository and click the [New Issue](https://github.com/Interrupt/delverengine/issues/new) button.
 * Label the issue appropriately:
   * For questions use `question`.
-  * For bugs use 'bug'.
-  * For feature requests use 'enhancement'.
+  * For bugs use `bug`.
+  * For feature requests use `enhancement`.
 
 ## 3. Write helpfully.
 * Be clear and precise.
